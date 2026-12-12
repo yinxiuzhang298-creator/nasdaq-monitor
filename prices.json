@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:44:52+08:00",
+  "updated": "2026-12-13T00:06:48+08:00",
   "assets": [
     {
       "id": "nq",
@@ -69,7 +69,7 @@
       "price": 640.57,
       "changePct": 1.26,
       "close_price": 632.6,
-      "close_pct": 0.61,
+      "close_pct": -3.23,
       "session": "实时",
       "high": 759.66,
       "highLabel": "历史收盘高点",
@@ -87,7 +87,7 @@
       "price": 648.43,
       "changePct": 0.26,
       "close_price": 646.73,
-      "close_pct": 0.03,
+      "close_pct": -2.91,
       "session": "实时",
       "high": 718.47,
       "highLabel": "历史高点",
