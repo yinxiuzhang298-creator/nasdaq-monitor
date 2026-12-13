@@ -1,5 +1,5 @@
 window.LATEST_PRICES = {
-  "updated": "2026-12-13T14:24:50+08:00",
+  "updated": "2026-12-14T06:02:35+08:00",
   "assets": [
     {
       "id": "nq",
