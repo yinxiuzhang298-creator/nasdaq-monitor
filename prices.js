@@ -1,13 +1,13 @@
 window.LATEST_PRICES = {
-  "updated": "2026-12-21T04:01:06+08:00",
+  "updated": "2026-12-21T07:30:23+08:00",
   "assets": [
     {
       "id": "nq",
       "label": "NQ 期货 · 纳指100",
       "currency": "",
       "decimals": 2,
-      "price": 28128.45,
-      "changePct": 1.66,
+      "price": 28196.33,
+      "changePct": 0.28,
       "high": null,
       "highLabel": "",
       "highDate": "",
@@ -87,7 +87,7 @@ window.LATEST_PRICES = {
       "price": 670.7,
       "changePct": 1.48,
       "close_price": 660.95,
-      "close_pct": 3.3,
+      "close_pct": 1.48,
       "session": "实时",
       "high": 718.47,
       "highLabel": "历史高点",
