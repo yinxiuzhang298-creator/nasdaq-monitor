@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T05:34:39+08:00",
+  "updated": "2027-01-01T10:08:48+08:00",
   "assets": [
     {
       "id": "nq",
       "label": "NQ 期货 · 纳指100",
       "currency": "",
       "decimals": 2,
-      "price": 27452.19,
+      "price": 27452.64,
       "changePct": -1.32,
       "high": null,
       "highLabel": "",
@@ -69,7 +69,7 @@
       "price": 662.52,
       "changePct": -1.06,
       "close_price": 669.63,
-      "close_pct": -0.75,
+      "close_pct": -0.58,
       "session": "实时",
       "high": 759.66,
       "highLabel": "历史收盘高点",
@@ -87,7 +87,7 @@
       "price": 665.01,
       "changePct": -0.87,
       "close_price": 670.86,
-      "close_pct": -0.89,
+      "close_pct": -0.35,
       "session": "实时",
       "high": 718.47,
       "highLabel": "历史高点",
